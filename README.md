@@ -109,4 +109,3 @@ transactions, profile — is fully functional end-to-end against the real backen
 | 13 | Testing, error handling polish, deployment |
 
 Say which phase to build next and it'll be implemented with full code, not placeholders.
-# VTU_MOPAY
