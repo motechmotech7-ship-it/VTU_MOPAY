@@ -1,0 +1,19 @@
+<svg width="1600" height="700" viewBox="0 0 1600 700" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="700" fill="url(#g2)"/>
+  <g opacity="0.10">
+    <rect x="1150" y="60" width="360" height="360" rx="40" fill="#ffffff"/>
+  </g>
+  <g opacity="0.12">
+    <rect x="60" y="420" width="260" height="260" rx="40" fill="#2563EB"/>
+  </g>
+  <text x="110" y="300" font-family="Inter, system-ui, sans-serif" font-size="56" font-weight="700" fill="#F8FAFC">Cheap Data, Every Network</text>
+  <text x="110" y="360" font-family="Inter, system-ui, sans-serif" font-size="28" fill="#E2E8F0">Daily, weekly and monthly bundles at the best rates</text>
+  <rect x="110" y="410" width="240" height="56" rx="12" fill="#2563EB"/>
+  <text x="140" y="446" font-family="Inter, system-ui, sans-serif" font-size="22" font-weight="600" fill="#F8FAFC">Browse plans</text>
+</svg>

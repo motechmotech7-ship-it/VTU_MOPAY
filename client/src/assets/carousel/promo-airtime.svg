@@ -1,0 +1,18 @@
+<svg width="1600" height="700" viewBox="0 0 1600 700" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="700" fill="url(#g1)"/>
+  <circle cx="1350" cy="150" r="220" fill="#ffffff" opacity="0.06"/>
+  <circle cx="1480" cy="520" r="150" fill="#10B981" opacity="0.15"/>
+  <g opacity="0.08">
+    <circle cx="180" cy="580" r="260" fill="#ffffff"/>
+  </g>
+  <text x="110" y="300" font-family="Inter, system-ui, sans-serif" font-size="56" font-weight="700" fill="#F8FAFC">Instant Airtime Top-Up</text>
+  <text x="110" y="360" font-family="Inter, system-ui, sans-serif" font-size="28" fill="#CBD5E1">MTN, Airtel, Glo &amp; 9mobile — delivered in seconds</text>
+  <rect x="110" y="410" width="220" height="56" rx="12" fill="#10B981"/>
+  <text x="140" y="446" font-family="Inter, system-ui, sans-serif" font-size="22" font-weight="600" fill="#0F172A">Recharge now</text>
+</svg>

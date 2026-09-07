@@ -1,0 +1,16 @@
+<svg width="1600" height="700" viewBox="0 0 1600 700" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E3A8A"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="700" fill="url(#g4)"/>
+  <g opacity="0.12">
+    <path d="M1300 60 L1420 110 L1420 260 C1420 350 1360 400 1300 430 C1240 400 1180 350 1180 260 L1180 110 Z" fill="#10B981"/>
+  </g>
+  <text x="110" y="300" font-family="Inter, system-ui, sans-serif" font-size="56" font-weight="700" fill="#F8FAFC">Your Money, Fully Protected</text>
+  <text x="110" y="360" font-family="Inter, system-ui, sans-serif" font-size="28" fill="#CBD5E1">Bank-grade encryption — no card details ever stored</text>
+  <rect x="110" y="410" width="260" height="56" rx="12" fill="#10B981"/>
+  <text x="140" y="446" font-family="Inter, system-ui, sans-serif" font-size="22" font-weight="600" fill="#0F172A">Learn about security</text>
+</svg>

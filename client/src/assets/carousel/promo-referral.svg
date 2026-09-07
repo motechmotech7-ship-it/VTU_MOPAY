@@ -1,0 +1,19 @@
+<svg width="1600" height="700" viewBox="0 0 1600 700" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="700" fill="url(#g3)"/>
+  <g opacity="0.10">
+    <circle cx="1400" cy="600" r="280" fill="#0F172A"/>
+  </g>
+  <g opacity="0.10">
+    <circle cx="150" cy="90" r="150" fill="#F8FAFC"/>
+  </g>
+  <text x="110" y="300" font-family="Inter, system-ui, sans-serif" font-size="56" font-weight="700" fill="#0F172A">Refer Friends, Earn Rewards</text>
+  <text x="110" y="360" font-family="Inter, system-ui, sans-serif" font-size="28" fill="#0F172A" opacity="0.85">Get wallet credit every time a friend joins Motech VTU</text>
+  <rect x="110" y="410" width="220" height="56" rx="12" fill="#0F172A"/>
+  <text x="140" y="446" font-family="Inter, system-ui, sans-serif" font-size="22" font-weight="600" fill="#F8FAFC">Invite now</text>
+</svg>
